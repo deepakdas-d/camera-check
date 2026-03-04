@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.32.0
+insightface==0.7.3
+opencv-python==4.10.0.84
+numpy==1.26.4
+onnxruntime==1.19.2          # or onnxruntime-gpu
+python-multipart             # for file uploads
